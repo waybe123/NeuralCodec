@@ -1,0 +1,15 @@
+[build-system]
+requires=["setuptools>=69"]
+build-backend="setuptools.build_meta"
+[project]
+name="neuralcodec"
+version="1.0.0"
+requires-python=">=3.10"
+dependencies=['torch', 'numpy', 'psutil', 'fire', 'soundfile', 'scipy', 'matplotlib']
+[project.scripts]
+neuralcodec="neuralcodec.cli:main"
+[tool.pytest.ini_options]
+pythonpath=["src"]
+
+[tool.ruff.lint]
+select=["E4","E7","E9","F"]

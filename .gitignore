@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+.*cache/
+*.pt
+*.mp4
+*.wav
+*.nc
+adapter*/
